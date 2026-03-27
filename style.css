@@ -1,0 +1,109 @@
+body {
+    background-color: #f0f4f8; 
+    color: #2d3436;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 17px;
+    line-height: 1.8; 
+    margin: 0;
+}
+
+h1, h2 {
+    font-family: 'Montserrat', sans-serif;
+    color: #1e3799; 
+}
+
+h1 {
+    font-size: 32px;
+    letter-spacing: -1px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 22px;
+    border-bottom: 2px solid #fab1a0; 
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+
+.container {
+    width: 650px;
+    margin: 50px auto;
+}
+
+
+@media (max-width: 700px) {
+    .container {
+        width: 90%;
+        margin: 20px auto;
+    }
+}
+
+.card-white {
+    background: white;
+    padding: 40px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    box-shadow: 0 15px 35px rgba(30, 55, 153, 0.1); 
+
+.text-center {
+    text-align: center;
+}
+
+.img-circle {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%; 
+    object-fit: cover;
+    border: 5px solid #ff7675; 
+    margin-bottom: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.btn-main {
+    display: inline-block;
+    background-color: #ff7675; 
+    color: white;
+    padding: 15px 30px;
+    border-radius: 50px; 
+    text-decoration: none;
+    font-weight: 600;
+    margin-top: 20px;
+    transition: all 0.3s ease;
+}
+
+.btn-main:hover {
+    background-color: #d63031;
+    transform: translateY(-3px); 
+    box-shadow: 0 10px 20px rgba(214, 48, 49, 0.2);
+}
+
+
+.list-inline {
+    list-style: none;
+    padding: 0;
+    margin-top: 30px;
+}
+
+.list-inline li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+.list-inline a {
+    text-decoration: none;
+    color: #1e3799;
+    font-weight: 600;
+    font-size: 18px;
+    transition: color 0.2s;
+}
+
+.list-inline a:hover {
+    color: #ff7675;
+}
+
+i {
+    margin-right: 10px;
+    color: #ff7675; 
+}
+Comment l'utiliser
